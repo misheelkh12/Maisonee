@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAISONE — Swagger Streetwear</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap');
+
+body {
+  margin: 0;
+  background: #0d0d0d;
+  color: #f5f5f5;
+  font-family: 'Montserrat', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* HEADER / HERO */
+header {
+  position: relative;
+  height: 80vh;
+  background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+header::after {
+  content:"";
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.65);
+}
+
+header .hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 20px;
+}
+
+header h1 {
+  font-size: 60px;
+  font-weight: 800;
+  margin: 0;
+  color: #a259ff;
+  letter-spacing: 3px;
+}
+
+header p {
+  font-size: 22px;
+  margin-top: 15px;
+  color: #4fe3c1;
+}
+
+/* SECTION GENERAL */
+.section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 36px;
+  color: #a259ff;
+  margin-bottom: 25px;
+}
+
+.section p {
+  font-size: 18px;
+  color: #ddd;
+  line-height: 1.7;
+  max-width: 800px;
+  margin: 0 auto 25px;
+}
+
+/* PRODUCTS GRID */
+.products .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px,1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #1a1a1a;
+  border-radius: 10px;
+  padding: 15px;
+  overflow: hidden;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: #222;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h4 {
+  margin: 15px 0 8px;
+  font-size: 20px;
+  color: #f5f5f5;
+}
+
+.card p {
+  margin: 0;
+  color: #aaa;
+  font-size: 16px;
+}
+
+/* VALUES GRID */
+.values-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.value-box {
+  background: #1b1b1b;
+  padding: 25px;
+  border-radius: 10px;
+  border: 2px solid #a259ff;
+  text-align: center;
+  transition: .3s;
+}
+
+.value-box h3 {
+  color: #4fe3c1;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.value-box:hover {
+  border-color: #4fe3c1;
+  transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 25px 0;
+  color: #777;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header>
+  <div class="hero-content">
+    <h1>MAISONE</h1>
+    <p>Streetwear for the real ones — Stay fresh, stay swaggy</p>
+  </div>
+</header>
+
+<!-- ABOUT / INTRO -->
+<section class="section">
+  <h2>Yo, Welcome to MAISONE</h2>
+  <p>This is the plug for all trendsetters and swaggers. We drop fresh fits that slap — bold, loud, and mad clean. Gear that talks louder than words.</p>
+</section>
+
+<!-- STORY -->
+<section class="section">
+  <h2>Our Hustle</h2>
+  <p>MAISONE started for the crew who runs the streets and sets the vibe. Inspired by street culture and pure drip, our pieces let you flex your style with zero cap.</p>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section products">
+  <h2>Swagger Drops</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/55/8b/54/558b54688b4464bbc075867cd29f827f.jpg" alt="Oversized Hoodie">
+      <h4>Samba Dark Blue</h4>
+      <p>$79.99</p>
+    </div>
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/16/cb/33/16cb33c57716e6c6a1f9a158f376dc40.jpg" alt="Graphic Tee">
+      <h4>Polo Jacket</h4>
+      <p9>$99.99</p>
+    </div>
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/ab/98/9b/ab989b5abb0d3a5a3e2485f850a519af.jpg" alt="Cargo Pants">
+      <h4> Miu Miu Bag</h4>
+      <p>$54.99</p>
+    </div>
+  </div>
+</section>
+
+<!-- VISION / MISSION -->
+<section class="section">
+  <h2>Our Mission</h2>
+  <p>We’re here to hook up the streets with drip that makes heads turn. Comfort, style, and confidence — that’s the vibe, no cap.</p>
+  <h2>Our Vision</h2>
+  <p>To be the top spot for every swagger out there — inspiring crews to flex their style with bold streetwear that hits different.</p>
+</section>
+
+<!-- VALUES -->
+<section class="section">
+  <h2>What We Stand For</h2>
+  <div class="values-container">
+    <div class="value-box">
+      <h3>Real Drip</h3>
+      <p>Fits that hit hard without trying too much.</p>
+    </div>
+    <div class="value-box">
+      <h3>Street Vibes</h3>
+      <p>Inspired by the block, the hustle, and youth energy.</p>
+    </div>
+    <div class="value-box">
+      <h3>Comfy Flex</h3>
+      <p>Look good, feel good, move with swag.</p>
+    </div>
+    <div class="value-box">
+      <h3>Confidence</h3>
+      <p>Swag ain’t just clothes — it’s attitude, we help show it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 MAISONE — Streetwear Swagger Brand. Stay fresh, stay real.
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
